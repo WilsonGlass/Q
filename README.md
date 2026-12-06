@@ -1,4 +1,4 @@
-Software Development (CS4500) project at Northeastern University. The requirements are listed on the course <a href="https://course.ccs.neu.edu/cs4500f23/">website</a> under 'Project Milestones'.
+Software Development (CS4500) project at Northeastern University. The requirements are listed on the course <a href="https://felleisen.org/matthias/4500-f23/index.html">website</a> under 'Project Milestones'.
 
 <b>Install dependencies</b>: pip install -r requirements.txt
 
